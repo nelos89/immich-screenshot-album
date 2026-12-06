@@ -70,3 +70,5 @@ the whole cycle with `test_cycle.py`, which fakes the Immich API.
 ## License
 
 MIT
+
+Made by [Manel García Pérez](https://manel.latribu.casa) for his family's photo library.
